@@ -114,7 +114,7 @@ UMKM-Ecommerce-Performance/
 │
 ├── README.md
 │
-├── dashboard/
+├── Dashboard/
 │   └── UMKM E-Commerce Performance.pbix
 │
 ├── data/
