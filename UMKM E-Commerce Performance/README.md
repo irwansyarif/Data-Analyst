@@ -150,16 +150,10 @@ Seluruh insight dan rekomendasi bisnis disusun berdasarkan hasil analisis datase
 
 ## 👨‍💻 Author
 
-**Nama:** [Nama Anda]
+**Nama:** [Irwan Syarif Hidayatullah]
 
 **Role:** Aspiring Data Analyst
 
 **Skills:** Microsoft Power BI, DAX, Data Visualization, Data Analysis
-
-**GitHub:** [Link GitHub Anda]
-
-**LinkedIn:** [Link LinkedIn Anda]
-
----
 
 *Project ini merupakan bagian dari pengembangan portfolio Data Analyst untuk menunjukkan kemampuan pengolahan data, pembuatan dashboard interaktif, analisis KPI, dan penerjemahan data menjadi informasi bisnis.*
